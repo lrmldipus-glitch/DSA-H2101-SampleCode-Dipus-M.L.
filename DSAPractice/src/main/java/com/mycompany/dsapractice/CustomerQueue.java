@@ -13,7 +13,7 @@ import java.util.Scanner;
 public class CustomerQueue {
     public static void main(String[] args){
     
-    // Data Structure: Stacks
+    // Data Structure: Queue
     Scanner scanner = new Scanner(System.in);
 
         // Declare the Queue OUTSIDE the loop so it remembers everyone
